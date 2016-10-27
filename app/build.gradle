@@ -46,10 +46,10 @@ android {
         targetSdkVersion 22
 
         // Defines the version number of your app.
-        versionCode 3
+        versionCode 10099
 
         // Defines a user-friendly version name for your app.
-        versionName "0.2"
+        versionName "1.0"
     }
     /**
      * The buildTypes {} block is where you can configure multiple build types.
@@ -67,6 +67,8 @@ android {
             minifyEnabled true // Enables code shrinking for the release build type.
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
+        debug {
+        }
     }
 }
 
@@ -78,7 +80,6 @@ android {
 dependencies {
     compile fileTree(include: ['*.jar'], dir: 'libs')
     testCompile 'junit:junit:4.12'
-    compile 'com.android.support:appcompat-v7:22.2.0'
     compile 'com.android.support:support-v4:22.0.1'
     compile 'com.google.android.gms:play-services-appindexing:8.1.0'
 }
